@@ -1,0 +1,42 @@
+.storage-panel {
+  width: 280px;
+  padding: 4px 10px;
+  border-radius: 12px;
+  background: var(--gray-1);
+}
+
+.panel-header {
+  user-select: none;
+  margin-top: 10px;
+}
+
+.panel-main{
+  padding-top: 10px;
+  padding-bottom: 5px;
+}
+
+.panel-footer {
+  margin-top: 10px;
+  background: var(--gray-2);
+  border-radius: 12px;
+  max-height: 0;
+  overflow: auto;
+  transition: max-height 200ms ease;
+}
+
+.open {
+  max-height: 160px;
+}
+
+
+.panel-search  {
+  opacity: 0;
+  height: 0;
+  overflow: hidden;
+  width: 100%;
+  transition: all 200ms ease;
+}
+.search  {
+  opacity: 1;
+  height: auto;
+}
